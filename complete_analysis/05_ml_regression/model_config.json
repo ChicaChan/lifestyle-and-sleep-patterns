@@ -1,0 +1,28 @@
+{
+  "best_model": "XGBoost",
+  "random_seed": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "feature_names": [
+    "Sleep Duration",
+    "Physical Activity Level",
+    "Stress Level",
+    "BMI_Category_Encoded",
+    "Age",
+    "Gender_Encoded",
+    "Occupation_Target_Encoded",
+    "BP_Category_Encoded",
+    "Heart Rate",
+    "Daily Steps",
+    "Active_Lifestyle",
+    "Optimal_Sleep_Duration",
+    "Stress_Activity_Ratio",
+    "Age_Group_Encoded",
+    "Is_High_Pressure_Job",
+    "BMI_Sleep_Interaction",
+    "Stress_Sleep_Interaction",
+    "Age_Sleep_Interaction"
+  ],
+  "target_variable": "Quality of Sleep",
+  "timestamp": "2025-10-03 20:57:44"
+}

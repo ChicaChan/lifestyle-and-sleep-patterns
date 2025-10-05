@@ -1,0 +1,128 @@
+{
+  "overall_score": 98.41,
+  "completeness_score": 95.5,
+  "accuracy_score": 99.2,
+  "consistency_score": 100.0,
+  "validity_score": 100.0,
+  "total_rows": 374,
+  "total_columns": 13,
+  "missing_values": [
+    {
+      "column": "Sleep Disorder",
+      "missing_count": 219,
+      "missing_percentage": 58.56
+    },
+    {
+      "column": "Person ID",
+      "missing_count": 0,
+      "missing_percentage": 0.0
+    },
+    {
+      "column": "Gender",
+      "missing_count": 0,
+      "missing_percentage": 0.0
+    },
+    {
+      "column": "Age",
+      "missing_count": 0,
+      "missing_percentage": 0.0
+    },
+    {
+      "column": "Occupation",
+      "missing_count": 0,
+      "missing_percentage": 0.0
+    },
+    {
+      "column": "Sleep Duration",
+      "missing_count": 0,
+      "missing_percentage": 0.0
+    },
+    {
+      "column": "Quality of Sleep",
+      "missing_count": 0,
+      "missing_percentage": 0.0
+    },
+    {
+      "column": "Physical Activity Level",
+      "missing_count": 0,
+      "missing_percentage": 0.0
+    },
+    {
+      "column": "Stress Level",
+      "missing_count": 0,
+      "missing_percentage": 0.0
+    },
+    {
+      "column": "BMI Category",
+      "missing_count": 0,
+      "missing_percentage": 0.0
+    },
+    {
+      "column": "Blood Pressure",
+      "missing_count": 0,
+      "missing_percentage": 0.0
+    },
+    {
+      "column": "Heart Rate",
+      "missing_count": 0,
+      "missing_percentage": 0.0
+    },
+    {
+      "column": "Daily Steps",
+      "missing_count": 0,
+      "missing_percentage": 0.0
+    }
+  ],
+  "duplicates": 0,
+  "outliers": {
+    "Sleep Duration": {
+      "lower_bound": 4.300000000000001,
+      "upper_bound": 9.899999999999999,
+      "outlier_count": 0,
+      "outlier_percentage": 0.0
+    },
+    "Physical Activity Level": {
+      "lower_bound": 0.0,
+      "upper_bound": 120.0,
+      "outlier_count": 0,
+      "outlier_percentage": 0.0
+    },
+    "Stress Level": {
+      "lower_bound": -0.5,
+      "upper_bound": 11.5,
+      "outlier_count": 0,
+      "outlier_percentage": 0.0
+    },
+    "Heart Rate": {
+      "lower_bound": 62.0,
+      "upper_bound": 78.0,
+      "outlier_count": 15,
+      "outlier_percentage": 4.01
+    },
+    "Daily Steps": {
+      "lower_bound": 2000.0,
+      "upper_bound": 11600.0,
+      "outlier_count": 0,
+      "outlier_percentage": 0.0
+    }
+  },
+  "issues_found": [
+    {
+      "type": "缺失值",
+      "severity": "低",
+      "description": "Sleep Disorder列有219个缺失值(表示无睡眠障碍)",
+      "recommendation": "将缺失值填充为\"None\""
+    },
+    {
+      "type": "数据一致性",
+      "severity": "中",
+      "description": "BMI Category中存在\"Normal\"和\"Normal Weight\"两种表述",
+      "recommendation": "统一为\"Normal\""
+    }
+  ],
+  "cleaning_operations": [
+    "将Sleep Disorder的219个缺失值填充为'None'",
+    "将BMI Category中的'Normal Weight'统一为'Normal' (21条记录)",
+    "将Blood Pressure拆分为Systolic_BP和Diastolic_BP"
+  ]
+}

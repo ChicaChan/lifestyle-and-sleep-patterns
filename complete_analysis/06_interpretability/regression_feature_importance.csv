@@ -1,0 +1,19 @@
+﻿Feature,Importance
+Optimal_Sleep_Duration,0.60382533
+Sleep Duration,0.2475132
+Stress Level,0.04792412
+Stress_Sleep_Interaction,0.025314724
+Heart Rate,0.024855498
+BP_Category_Encoded,0.009500806
+Age,0.008471379
+BMI_Category_Encoded,0.006798777
+Age_Sleep_Interaction,0.0067338645
+Daily Steps,0.004180223
+Age_Group_Encoded,0.0039790478
+BMI_Sleep_Interaction,0.0035066938
+Is_High_Pressure_Job,0.0019747552
+Physical Activity Level,0.0019545308
+Gender_Encoded,0.0016135256
+Occupation_Target_Encoded,0.0010924579
+Stress_Activity_Ratio,0.0007226724
+Active_Lifestyle,3.836929e-05

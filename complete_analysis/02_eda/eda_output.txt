@@ -1,0 +1,91 @@
+================================================================================
+探索性数据分析 (EDA) - 睡眠健康与生活方式数据集
+================================================================================
+
+【1. 数据加载与概览】
+--------------------------------------------------------------------------------
+数据集形状: 374 行 × 15 列
+
+数据集列名:
+['Person ID', 'Gender', 'Age', 'Occupation', 'Sleep Duration', 'Quality of Sleep', 'Physical Activity Level', 'Stress Level', 'BMI Category', 'Blood Pressure', 'Heart Rate', 'Daily Steps', 'Sleep Disorder', 'Systolic_BP', 'Diastolic_BP']
+
+缺失值检查:
+Person ID                  0
+Gender                     0
+Age                        0
+Occupation                 0
+Sleep Duration             0
+Quality of Sleep           0
+Physical Activity Level    0
+Stress Level               0
+BMI Category               0
+Blood Pressure             0
+Heart Rate                 0
+Daily Steps                0
+Sleep Disorder             0
+Systolic_BP                0
+Diastolic_BP               0
+dtype: int64
+
+重复行数: 0
+
+数据类型:
+Person ID                    int64
+Gender                      object
+Age                          int64
+Occupation                  object
+Sleep Duration             float64
+Quality of Sleep             int64
+Physical Activity Level      int64
+Stress Level                 int64
+BMI Category                object
+Blood Pressure              object
+Heart Rate                   int64
+Daily Steps                  int64
+Sleep Disorder              object
+Systolic_BP                  int64
+Diastolic_BP                 int64
+dtype: object
+
+数据集基本信息:
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 374 entries, 0 to 373
+Data columns (total 15 columns):
+ #   Column                   Non-Null Count  Dtype  
+---  ------                   --------------  -----  
+ 0   Person ID                374 non-null    int64  
+ 1   Gender                   374 non-null    object 
+ 2   Age                      374 non-null    int64  
+ 3   Occupation               374 non-null    object 
+ 4   Sleep Duration           374 non-null    float64
+ 5   Quality of Sleep         374 non-null    int64  
+ 6   Physical Activity Level  374 non-null    int64  
+ 7   Stress Level             374 non-null    int64  
+ 8   BMI Category             374 non-null    object 
+ 9   Blood Pressure           374 non-null    object 
+ 10  Heart Rate               374 non-null    int64  
+ 11  Daily Steps              374 non-null    int64  
+ 12  Sleep Disorder           374 non-null    object 
+ 13  Systolic_BP              374 non-null    int64  
+ 14  Diastolic_BP             374 non-null    int64  
+dtypes: float64(1), int64(9), object(5)
+memory usage: 44.0+ KB
+
+【2. 描述性统计分析】
+--------------------------------------------------------------------------------
+
+2.1 数值型变量描述性统计
+                    变量名  样本数          均值         标准差    最小值  25%分位数    中位数  75%分位数     最大值        偏度        峰度
+                    Age  374   42.184492    8.673133   27.0   35.25   43.0    50.0    59.0  0.257222 -0.909780
+         Sleep Duration  374    7.132086    0.795657    5.8    6.40    7.2     7.8     8.5  0.037554 -1.286506
+       Quality of Sleep  374    7.312834    1.196956    4.0    6.00    7.0     8.0     9.0 -0.207448 -0.748276
+Physical Activity Level  374   59.171123   20.830804   30.0   45.00   60.0    75.0    90.0  0.074487 -1.266068
+           Stress Level  374    5.385027    1.774526    3.0    4.00    5.0     7.0     8.0  0.154330 -1.327307
+            Systolic_BP  374  128.553476    7.748118  115.0  125.00  130.0   135.0   142.0 -0.035669 -0.893544
+           Diastolic_BP  374   84.649733    6.161611   75.0   80.00   85.0    90.0    95.0  0.378570 -0.838693
+             Heart Rate  374   70.165775    4.135676   65.0   68.00   70.0    72.0    86.0  1.224824  2.286455
+            Daily Steps  374 6816.844920 1617.915679 3000.0 5600.00 7000.0  8000.0 10000.0  0.178277 -0.394031
+Traceback (most recent call last):
+  File "F:\项目\数分项目\Lifestyle and Sleep Patterns\complete_analysis\02_eda\comprehensive_eda.py", line 90, in <module>
+    print(f"\n\u2713 统计摘要已保存至: {OUTPUT_DIR}/statistical_summary.csv")
+UnicodeEncodeError: 'gbk' codec can't encode character '\u2713' in position 2: illegal multibyte sequence

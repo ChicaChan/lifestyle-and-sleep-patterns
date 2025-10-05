@@ -1,0 +1,18 @@
+﻿Feature,Importance
+BMI_Category_Encoded,0.37121305
+BMI_Sleep_Interaction,0.09019818
+Occupation_Target_Encoded,0.08675992
+Physical Activity Level,0.05688705
+Heart Rate,0.054106437
+Stress_Activity_Ratio,0.0435835
+Daily Steps,0.042366005
+Optimal_Sleep_Duration,0.041931495
+Is_Healthcare_Worker,0.035364266
+Gender_Encoded,0.028846879
+Age_Group_Encoded,0.025275422
+Stress Level,0.024964659
+Sleep Duration,0.024908902
+BP_Category_Encoded,0.022298316
+Is_High_Pressure_Job,0.021168156
+Age_Sleep_Interaction,0.017164731
+Active_Lifestyle,0.012963004

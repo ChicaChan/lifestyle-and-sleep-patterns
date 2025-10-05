@@ -1,0 +1,72 @@
+{
+  "Sleep_Disorder_Binary": {
+    "0": "No Disorder",
+    "1": "Has Disorder"
+  },
+  "Sleep_Disorder_Type": {
+    "No Disorder": 0,
+    "Insomnia": 1,
+    "Sleep Apnea": 2
+  },
+  "Gender": {
+    "Male": 0,
+    "Female": 1
+  },
+  "BMI_Category": {
+    "Normal": 0,
+    "Overweight": 1,
+    "Obese": 2
+  },
+  "BP_Category": {
+    "Normal": 0,
+    "Elevated": 1,
+    "High": 2
+  },
+  "Heart_Rate_Category": {
+    "Low": 0,
+    "Normal": 1,
+    "Elevated": 2,
+    "High": 3
+  },
+  "Age_Group": {
+    "Young": 0,
+    "Middle": 1,
+    "Senior": 2
+  },
+  "Occupation_Stress_Level": {
+    "Low": 0,
+    "Medium": 1,
+    "High": 2
+  },
+  "Occupation_Label": {
+    "Accountant": 0.0,
+    "Doctor": 1.0,
+    "Engineer": 2.0,
+    "Lawyer": 3.0,
+    "Manager": 4.0,
+    "Nurse": 5.0,
+    "Sales Representative": 6.0,
+    "Salesperson": 7.0,
+    "Scientist": 8.0,
+    "Software Engineer": 9.0,
+    "Teacher": 10.0
+  },
+  "Occupation_Target": {
+    "Accountant": 0.1891891891891892,
+    "Doctor": 0.09859154929577464,
+    "Engineer": 0.09523809523809523,
+    "Lawyer": 0.10638297872340426,
+    "Manager": 0.0,
+    "Nurse": 0.8767123287671232,
+    "Sales Representative": 1.0,
+    "Salesperson": 0.9375,
+    "Scientist": 0.5,
+    "Software Engineer": 0.25,
+    "Teacher": 0.775
+  },
+  "Sleep_Quality_Category": {
+    "Poor": 0,
+    "Fair": 1,
+    "Good": 2
+  }
+}

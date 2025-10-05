@@ -1,0 +1,291 @@
+================================================================================
+探索性数据分析 (EDA) - 睡眠健康与生活方式数据集
+================================================================================
+
+【1. 数据加载与概览】
+--------------------------------------------------------------------------------
+数据集形状: 374 行 × 15 列
+
+数据集列名:
+['Person ID', 'Gender', 'Age', 'Occupation', 'Sleep Duration', 'Quality of Sleep', 'Physical Activity Level', 'Stress Level', 'BMI Category', 'Blood Pressure', 'Heart Rate', 'Daily Steps', 'Sleep Disorder', 'Systolic_BP', 'Diastolic_BP']
+
+缺失值检查:
+Person ID                  0
+Gender                     0
+Age                        0
+Occupation                 0
+Sleep Duration             0
+Quality of Sleep           0
+Physical Activity Level    0
+Stress Level               0
+BMI Category               0
+Blood Pressure             0
+Heart Rate                 0
+Daily Steps                0
+Sleep Disorder             0
+Systolic_BP                0
+Diastolic_BP               0
+dtype: int64
+
+重复行数: 0
+
+数据类型:
+Person ID                    int64
+Gender                      object
+Age                          int64
+Occupation                  object
+Sleep Duration             float64
+Quality of Sleep             int64
+Physical Activity Level      int64
+Stress Level                 int64
+BMI Category                object
+Blood Pressure              object
+Heart Rate                   int64
+Daily Steps                  int64
+Sleep Disorder              object
+Systolic_BP                  int64
+Diastolic_BP                 int64
+dtype: object
+
+数据集基本信息:
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 374 entries, 0 to 373
+Data columns (total 15 columns):
+ #   Column                   Non-Null Count  Dtype  
+---  ------                   --------------  -----  
+ 0   Person ID                374 non-null    int64  
+ 1   Gender                   374 non-null    object 
+ 2   Age                      374 non-null    int64  
+ 3   Occupation               374 non-null    object 
+ 4   Sleep Duration           374 non-null    float64
+ 5   Quality of Sleep         374 non-null    int64  
+ 6   Physical Activity Level  374 non-null    int64  
+ 7   Stress Level             374 non-null    int64  
+ 8   BMI Category             374 non-null    object 
+ 9   Blood Pressure           374 non-null    object 
+ 10  Heart Rate               374 non-null    int64  
+ 11  Daily Steps              374 non-null    int64  
+ 12  Sleep Disorder           374 non-null    object 
+ 13  Systolic_BP              374 non-null    int64  
+ 14  Diastolic_BP             374 non-null    int64  
+dtypes: float64(1), int64(9), object(5)
+memory usage: 44.0+ KB
+
+【2. 描述性统计分析】
+--------------------------------------------------------------------------------
+
+2.1 数值型变量描述性统计
+                    变量名  样本数          均值         标准差    最小值  25%分位数    中位数  75%分位数     最大值        偏度        峰度
+                    Age  374   42.184492    8.673133   27.0   35.25   43.0    50.0    59.0  0.257222 -0.909780
+         Sleep Duration  374    7.132086    0.795657    5.8    6.40    7.2     7.8     8.5  0.037554 -1.286506
+       Quality of Sleep  374    7.312834    1.196956    4.0    6.00    7.0     8.0     9.0 -0.207448 -0.748276
+Physical Activity Level  374   59.171123   20.830804   30.0   45.00   60.0    75.0    90.0  0.074487 -1.266068
+           Stress Level  374    5.385027    1.774526    3.0    4.00    5.0     7.0     8.0  0.154330 -1.327307
+            Systolic_BP  374  128.553476    7.748118  115.0  125.00  130.0   135.0   142.0 -0.035669 -0.893544
+           Diastolic_BP  374   84.649733    6.161611   75.0   80.00   85.0    90.0    95.0  0.378570 -0.838693
+             Heart Rate  374   70.165775    4.135676   65.0   68.00   70.0    72.0    86.0  1.224824  2.286455
+            Daily Steps  374 6816.844920 1617.915679 3000.0 5600.00 7000.0  8000.0 10000.0  0.178277 -0.394031
+
+[OK] 统计摘要已保存至: F:\项目\数分项目\Lifestyle and Sleep Patterns\complete_analysis\02_eda/statistical_summary.csv
+
+2.2 分类型变量频数统计
+
+Gender:
+         频数  百分比(%)
+Gender             
+Male    189   50.53
+Female  185   49.47
+
+Occupation:
+                      频数  百分比(%)
+Occupation                      
+Nurse                 73   19.52
+Doctor                71   18.98
+Engineer              63   16.84
+Lawyer                47   12.57
+Teacher               40   10.70
+Accountant            37    9.89
+Salesperson           32    8.56
+Software Engineer      4    1.07
+Scientist              4    1.07
+Sales Representative   2    0.53
+Manager                1    0.27
+
+BMI Category:
+               频数  百分比(%)
+BMI Category             
+Normal        216   57.75
+Overweight    148   39.57
+Obese          10    2.67
+
+Sleep Disorder:
+                 频数  百分比(%)
+Sleep Disorder             
+No Disorder     219   58.56
+Sleep Apnea      78   20.86
+Insomnia         77   20.59
+
+【3. 相关性分析】
+--------------------------------------------------------------------------------
+
+3.1 数值变量Pearson相关系数矩阵
+                           Age  Sleep Duration  Quality of Sleep  Physical Activity Level  Stress Level  Systolic_BP  Diastolic_BP  Heart Rate  Daily Steps
+Age                      1.000           0.345             0.474                    0.179        -0.422        0.606         0.594      -0.226        0.058
+Sleep Duration           0.345           1.000             0.883                    0.212        -0.811       -0.180        -0.167      -0.516       -0.040
+Quality of Sleep         0.474           0.883             1.000                    0.193        -0.899       -0.122        -0.110      -0.660        0.017
+Physical Activity Level  0.179           0.212             0.193                    1.000        -0.034        0.265         0.383       0.137        0.773
+Stress Level            -0.422          -0.811            -0.899                   -0.034         1.000        0.103         0.092       0.670        0.187
+Systolic_BP              0.606          -0.180            -0.122                    0.265         0.103        1.000         0.973       0.294        0.103
+Diastolic_BP             0.594          -0.167            -0.110                    0.383         0.092        0.973         1.000       0.271        0.242
+Heart Rate              -0.226          -0.516            -0.660                    0.137         0.670        0.294         0.271       1.000       -0.030
+Daily Steps              0.058          -0.040             0.017                    0.773         0.187        0.103         0.242      -0.030        1.000
+
+[OK] 相关系数矩阵已保存至: F:\项目\数分项目\Lifestyle and Sleep Patterns\complete_analysis\02_eda/correlation_matrix.csv
+
+3.2 重要相关关系识别
+
+强相关变量对 (|r| > 0.7):
+  Sleep Duration <-> Quality of Sleep: r = 0.883
+  Sleep Duration <-> Stress Level: r = -0.811
+  Quality of Sleep <-> Stress Level: r = -0.899
+  Physical Activity Level <-> Daily Steps: r = 0.773
+  Systolic_BP <-> Diastolic_BP: r = 0.973
+
+中度相关变量对 (0.4 < |r| < 0.7):
+  Age <-> Quality of Sleep: r = 0.474
+  Age <-> Stress Level: r = -0.422
+  Age <-> Systolic_BP: r = 0.606
+  Age <-> Diastolic_BP: r = 0.594
+  Sleep Duration <-> Heart Rate: r = -0.516
+  Quality of Sleep <-> Heart Rate: r = -0.660
+  Stress Level <-> Heart Rate: r = 0.670
+
+3.3 与睡眠质量相关性最强的变量:
+Quality of Sleep           1.000000
+Sleep Duration             0.883213
+Age                        0.473734
+Physical Activity Level    0.192896
+Daily Steps                0.016791
+Diastolic_BP              -0.110151
+Systolic_BP               -0.121632
+Heart Rate                -0.659865
+Stress Level              -0.898752
+Name: Quality of Sleep, dtype: float64
+
+【4. 分组统计分析】
+--------------------------------------------------------------------------------
+
+4.1 按睡眠障碍类型分组统计
+                  Age             Sleep Duration             Quality of Sleep             Physical Activity Level              Stress Level             Systolic_BP             Diastolic_BP             Heart Rate             Daily Steps               
+                 mean   std count           mean   std count             mean   std count                    mean    std count         mean   std count        mean   std count         mean   std count       mean   std count        mean      std count
+Sleep Disorder                                                                                                                                                                                                                                            
+Insomnia        43.52  4.81    77           6.59  0.39    77             6.53  0.80    77                   46.82  11.75    77         5.87  1.46    77      132.04  3.94    77        86.86  3.18    77      70.47  4.95    77     5901.30  1000.33    77
+No Disorder     39.04  7.83   219           7.36  0.73   219             7.63  0.98   219                   57.95  20.93   219         5.11  1.59   219      124.05  5.73   219        81.00  3.99   219      69.02  2.66   219     6852.97  1393.47   219
+Sleep Apnea     49.71  8.99    78           7.03  0.97    78             7.21  1.65    78                   74.79  17.93    78         5.67  2.33    78      137.77  5.14    78        92.72  4.49    78      73.09  5.12    78     7619.23  2168.19    78
+
+4.2 按性别分组统计
+          Age       Sleep Duration       Quality of Sleep       Physical Activity Level        Stress Level       Systolic_BP       Diastolic_BP       Heart Rate       Daily Steps         
+         mean   std           mean   std             mean   std                    mean    std         mean   std        mean   std         mean   std       mean   std        mean      std
+Gender                                                                                                                                                                                      
+Female  47.41  8.09           7.23  0.88             7.66  1.28                   59.14  21.02         4.68  1.91      130.20  9.48        86.32  7.88      69.26  4.43     6840.54  1733.38
+Male    37.07  5.66           7.04  0.69             6.97  1.00                   59.20  20.70         6.08  1.30      126.94  5.09        83.02  3.02      71.05  3.62     6793.65  1500.59
+
+各性别睡眠障碍发生率:
+Sleep Disorder  Insomnia  No Disorder  Sleep Apnea
+Gender                                            
+Female             19.46        44.32        36.22
+Male               21.69        72.49         5.82
+
+4.3 按年龄组分组统计
+                  Age       Sleep Duration       Quality of Sleep       Physical Activity Level        Stress Level       Systolic_BP       Diastolic_BP       Heart Rate       Daily Steps         
+                 mean   std           mean   std             mean   std                    mean    std         mean   std        mean   std         mean   std       mean   std        mean      std
+Age_Group                                                                                                                                                                                           
+Young (27-35)   31.41  2.04           6.85  0.79             6.50  0.97                   51.39  19.93         6.57  1.39      123.77  5.06        81.00  2.86      71.84  4.27     6389.36  1736.67
+Middle (36-50)  42.36  4.21           6.93  0.60             7.17  0.96                   64.31  18.99         5.51  1.49      129.36  7.81        85.31  6.01      70.41  4.02     7229.90  1535.47
+Senior (51-59)  55.03  2.90           8.02  0.64             8.70  0.80                   55.00  22.89         3.58  1.44      132.32  7.55        87.39  7.44      67.45  2.74     6236.84  1364.98
+
+4.4 按职业分组统计（睡眠质量和压力水平）
+                     Quality of Sleep             Stress Level             Sleep Duration            
+                                 mean   std count         mean   std count           mean   std count
+Occupation                                                                                           
+Sales Representative             4.00  0.00     2         8.00  0.00     2           5.90  0.00     2
+Scientist                        5.00  1.15     4         7.00  1.15     4           6.00  0.23     4
+Salesperson                      6.00  0.00    32         7.00  0.00    32           6.40  0.09    32
+Software Engineer                6.50  1.91     4         6.00  1.41     4           6.75  0.87     4
+Doctor                           6.65  0.76    71         6.73  1.37    71           6.97  0.86    71
+Teacher                          6.98  0.66    40         4.53  1.06    40           6.69  0.23    40
+Manager                          7.00   NaN     1         5.00   NaN     1           6.90   NaN     1
+Nurse                            7.37  1.55    73         5.55  2.39    73           7.06  0.99    73
+Accountant                       7.89  0.46    37         4.59  1.24    37           7.11  0.31    37
+Lawyer                           7.89  0.31    47         5.06  0.25    47           7.41  0.27    47
+Engineer                         8.41  0.75    63         3.89  1.14    63           7.99  0.51    63
+
+各职业睡眠障碍发生率:
+Sleep Disorder        Insomnia  No Disorder  Sleep Apnea
+Occupation                                              
+Accountant               18.92        81.08         0.00
+Doctor                    4.23        90.14         5.63
+Engineer                  7.94        90.48         1.59
+Lawyer                    4.26        89.36         6.38
+Manager                   0.00       100.00         0.00
+Nurse                     4.11        12.33        83.56
+Sales Representative      0.00         0.00       100.00
+Salesperson              90.62         6.25         3.12
+Scientist                 0.00        50.00        50.00
+Software Engineer        25.00        75.00         0.00
+Teacher                  67.50        22.50        10.00
+
+[OK] 分组统计已保存至: F:\项目\数分项目\Lifestyle and Sleep Patterns\complete_analysis\02_eda/grouped_statistics.csv
+
+【5. 统计假设检验】
+--------------------------------------------------------------------------------
+
+5.1 独立样本t检验
+
+H1: 男性和女性的睡眠质量存在显著差异
+  男性均值: 6.968, 女性均值: 7.665
+  t统计量: -5.875, p值: 0.0000
+  Cohen's d: -0.608
+  结论: 拒绝原假设 (α=0.05)
+
+H2: 有无睡眠障碍者的压力水平存在显著差异
+  有障碍均值: 5.768, 无障碍均值: 5.114
+  t统计量: 3.564, p值: 0.0004
+  Cohen's d: 0.374
+  结论: 拒绝原假设 (α=0.05)
+
+H3: 有无睡眠障碍者的运动水平存在显著差异
+  有障碍均值: 60.897, 无障碍均值: 57.950
+  t统计量: 1.349, p值: 0.1781
+  Cohen's d: 0.142
+  结论: 不拒绝原假设 (α=0.05)
+
+5.2 方差分析（ANOVA）
+
+H4: 不同睡眠障碍类型的睡眠质量存在显著差异
+  F统计量: 27.601, p值: 0.0000
+  各组均值: {'Insomnia': 6.532467532467533, 'No Disorder': 7.6255707762557075, 'Sleep Apnea': 7.205128205128205}
+  结论: 拒绝原假设 (α=0.05)
+
+H5: 不同BMI分类的睡眠质量存在显著差异
+  F统计量: 22.011, p值: 0.0000
+  各组均值: {'Normal': 7.638888888888889, 'Obese': 6.4, 'Overweight': 6.898648648648648}
+  结论: 拒绝原假设 (α=0.05)
+
+H6: 不同职业类型的压力水平存在显著差异
+  F统计量: 21.636, p值: 0.0000
+  各职业压力均值: {'Sales Representative': 8.0, 'Salesperson': 7.0, 'Scientist': 7.0, 'Doctor': 6.732394366197183, 'Software Engineer': 6.0, 'Nurse': 5.5479452054794525, 'Lawyer': 5.0638297872340425, 'Manager': 5.0, 'Accountant': 4.594594594594595, 'Teacher': 4.525, 'Engineer': 3.888888888888889}
+  结论: 拒绝原假设 (α=0.05)
+
+5.3 卡方检验（分类变量关联性）
+
+H7: 性别与睡眠障碍类型存在关联
+  列联表:
+Sleep Disorder  Insomnia  No Disorder  Sleep Apnea
+Gender                                            
+Female                36           82           67
+Male                  41          137           11
+Traceback (most recent call last):
+  File "F:\项目\数分项目\Lifestyle and Sleep Patterns\complete_analysis\02_eda\comprehensive_eda_fixed.py", line 404, in <module>
+    print(f"  χ\xb2统计量: {chi2:.3f}, p值: {p_value:.4f}")
+UnicodeEncodeError: 'gbk' codec can't encode character '\xb2' in position 3: illegal multibyte sequence

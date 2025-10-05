@@ -1,0 +1,19 @@
+[
+  "BMI_Category_Encoded",
+  "Occupation_Target_Encoded",
+  "BP_Category_Encoded",
+  "Age_Group_Encoded",
+  "Gender_Encoded",
+  "Physical Activity Level",
+  "Daily Steps",
+  "Sleep Duration",
+  "Stress Level",
+  "Heart Rate",
+  "Active_Lifestyle",
+  "Optimal_Sleep_Duration",
+  "Is_Healthcare_Worker",
+  "Is_High_Pressure_Job",
+  "BMI_Sleep_Interaction",
+  "Stress_Activity_Ratio",
+  "Age_Sleep_Interaction"
+]
